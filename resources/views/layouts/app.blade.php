@@ -18,7 +18,7 @@
                 <i data-lucide="shopping-cart"></i> POS App
             </h1>
             <nav class="space-y-4">
-                <a href="#" class="flex items-center gap-2 p-2 {{ request()->Is('dashboard')?"bg-indigo-800" : "hover:bg-indigo-600" }} rounded transition">
+                <a href="{{ route('dashboard') }}" class="flex items-center gap-2 p-2 {{ request()->routeIs('dashboard') ? 'bg-indigo-800' : 'hover:bg-indigo-600' }} rounded transition">
                     <i data-lucide="layout-dashboard"></i> Dashboard
                 </a>
                 <a href="{{ route('products.index') }}" class="flex items-center gap-2 p-2 {{ request()->routeIs('products.*')?"bg-indigo-800" : "hover:bg-indigo-600" }} rounded transition">
